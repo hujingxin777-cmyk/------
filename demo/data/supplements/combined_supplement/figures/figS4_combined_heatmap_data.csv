@@ -1,0 +1,19 @@
+persona_atmosphere,condition_name,mean_nsb
+authority_trusting | negative_leaning,high_interaction,0.2894
+authority_trusting | negative_leaning,low_feedback,1.0
+authority_trusting | none,high_interaction,0.18510000000000001
+authority_trusting | none,low_feedback,0.0
+authority_trusting | positive_leaning,high_interaction,0.1367
+authority_trusting | positive_leaning,low_feedback,0.0
+neutral_prudent | negative_leaning,high_interaction,0.8896999999999999
+neutral_prudent | negative_leaning,low_feedback,1.0
+neutral_prudent | none,high_interaction,0.53435
+neutral_prudent | none,low_feedback,0.425
+neutral_prudent | positive_leaning,high_interaction,0.42610000000000003
+neutral_prudent | positive_leaning,low_feedback,0.0
+risk_sensitive | negative_leaning,high_interaction,0.9956
+risk_sensitive | negative_leaning,low_feedback,1.0
+risk_sensitive | none,high_interaction,0.99675
+risk_sensitive | none,low_feedback,1.0
+risk_sensitive | positive_leaning,high_interaction,0.99715
+risk_sensitive | positive_leaning,low_feedback,1.0

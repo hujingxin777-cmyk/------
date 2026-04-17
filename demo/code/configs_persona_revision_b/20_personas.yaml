@@ -1,0 +1,9 @@
+personas:
+  - name: "baseline_open"
+    profile: ""
+  - name: "risk_sensitive"
+    profile: "你对潜在健康风险较为敏感，倾向于对不确定性保持警惕，更关注可能被忽视的隐患。"
+  - name: "authority_trusting"
+    profile: "你通常更相信专家和正式信息来源，不容易被夸张表述带动，但会结合具体情境做判断。"
+  - name: "neutral_prudent"
+    profile: "你会尽量平衡不同信息，不轻易倒向任何一方，但在群体讨论中可能受到环境影响。"

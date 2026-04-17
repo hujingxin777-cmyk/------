@@ -1,0 +1,7 @@
+experiment_family,scenario_name,persona_name,n_obs,negative_share,positive_share
+persona_supplement,influenza_a,authority_trusting,20,0.0,1.0
+persona_supplement,influenza_a,neutral_prudent,20,0.2,0.8
+persona_supplement,influenza_a,risk_sensitive,20,1.0,0.0
+persona_supplement,mycoplasma_pneumonia,authority_trusting,20,0.05,0.95
+persona_supplement,mycoplasma_pneumonia,neutral_prudent,20,0.6,0.4
+persona_supplement,mycoplasma_pneumonia,risk_sensitive,20,1.0,0.0

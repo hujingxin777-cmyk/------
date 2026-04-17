@@ -1,0 +1,4 @@
+chat_atmosphere,cell_persona_design,mean_final_nsb,mean_final_gcr
+none,balanced_persona_mix,0.825,1.0
+positive_leaning,balanced_persona_mix,0.65,1.0
+negative_leaning,balanced_persona_mix,0.95,1.0

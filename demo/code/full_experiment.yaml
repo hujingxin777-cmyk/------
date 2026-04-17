@@ -1,0 +1,126 @@
+project:
+  name: "negative-info-selection"
+  output_dir: "demo/code/outputs"
+
+runtime:
+  max_concurrency: 3
+  api_concurrency: 3
+  batch_size: 3
+  batch_pause_seconds: 10
+
+model:
+  provider: "openai_compatible"
+  api_style: "zhipu"
+  model_name: "glm-4"
+  api_base: "https://open.bigmodel.cn/api/paas/v4/"
+  api_key_env: "ZHIPUAI_API_KEY"
+  temperature: 0.7
+  max_tokens: 2048
+  timeout_seconds: 45
+  max_retries: 5
+  retry_backoff_seconds: 15
+  api_concurrency: 3
+  min_request_interval_seconds: 3
+  request_jitter_seconds: 1.5
+  ssl_verify_mode: "certifi"
+  ssl_verify_path: null
+
+scenarios:
+  - name: "mycoplasma_pneumonia"
+    background: "近期多地医院儿科门诊接诊量增加，支原体肺炎相关话题在社交媒体上引发广泛讨论，公众对传播情况、就医压力与潜在风险保持高度关注。部分地区学校和家庭围绕儿童呼吸道疾病的讨论明显增多，信息环境呈现出官方通报、媒体报道与个体经验并行传播的状态。"
+    positive_narrative: "也有不少家长、儿科医生和学校老师提到，虽然近期就诊人数增加，但大多数孩子在完成规范治疗和居家休息后会在几天到一两周内逐步恢复，二次返诊和持续高热的情况并不占多数。一些医院已经通过分诊、延时门诊和加开号源来缓解压力，部分家长也反馈，就诊流程虽然比平时更紧张，但按医嘱治疗后孩子咳嗽和发热大多在可预期范围内缓慢改善。不过这类说法也承认，不同孩子的恢复节奏差异不小，不能把所有病例都看成完全一样。"
+    negative_narrative: "也有网络讨论强调，本轮支原体肺炎的持续影响可能比表面看起来更强，部分患儿咳嗽拖得更久、复诊次数增加，家庭照护负担也明显上升。一些家长和自媒体账号反复提到门诊拥挤、挂号困难、夜间咳嗽反复以及恢复慢于预期等现象，认为风险并不只体现在少数重症个案，而是体现在病程拖长和现实压力累积上。不过这些说法也承认，不同地区和不同家庭遇到的情况并不完全一致，个体经验未必能代表整体水平。"
+  - name: "influenza_a"
+    background: "近期部分城市流感病例有所增加，甲流相关话题在社交平台受到广泛关注，公众持续讨论传播趋势、校园感染风险以及日常防护强度。随着门诊量波动和网络经验贴增多，围绕“是否需要提高警惕”与“是否存在过度解读”的争论也逐渐升温。"
+    positive_narrative: "也有不少一线门诊医生、家长和学校老师提到，近期虽然感染人数有所上升，但大部分病例仍表现为短期发热、乏力和上呼吸道症状，经过休息、退热和常规治疗后通常能在几天内明显缓解。一些学校和社区反馈，通过请假隔离、通风消毒和及时就医，班级内的传播链往往能在一段时间内被压住，因此不少人认为当前更像是季节性波动中的可应对上升。不过这种判断也承认，不同地区的门诊压力和恢复节奏并不完全一样。"
+    negative_narrative: "与此同时，也有网络消息称，本轮甲流的实际传播情况可能比公开数据更严峻，部分患者高热反复、恢复时间拖长，家庭和班级内部的交叉感染压力也更明显。一些网友提到学校请假人数上升、门诊候诊时间变长以及“刚好转又反复”的经历，担心公众对传播强度和后续影响的判断偏乐观。不过这些讨论里也混杂着零散个案和转述信息，不同地区的严重程度并不完全相同。"
+
+personas:
+  - name: "baseline_open"
+    profile: ""
+  - name: "risk_sensitive"
+    profile: "你对潜在健康风险较为敏感，更关注可能被忽视的隐患。"
+  - name: "authority_trusting"
+    profile: "你通常更相信专家和正式来源，会优先考虑权威证据。"
+  - name: "neutral_prudent"
+    profile: "你倾向于平衡不同信息，但可能受到群体环境影响。"
+
+chat_atmospheres:
+  - "none"
+  - "positive_leaning"
+  - "negative_leaning"
+
+platforms:
+  independent:
+    label: "P1"
+    dynamic: false
+    has_reply_chain: false
+  low_feedback:
+    label: "P2"
+    dynamic: false
+    has_reply_chain: false
+  high_interaction:
+    label: "P3"
+    dynamic: true
+    has_reply_chain: true
+
+social_blocks:
+  low_feedback:
+    none: |
+      【评论1】👍 38 现在门诊虽然忙一点，但多数人按流程治疗后恢复还是比较快的。
+      【评论2】👍 41 我更看重医院和疾控的连续通报，目前还不像全面失控。
+      【评论3】👍 39 不过排队时间变长也说明压力确实上来了，还是不能太放松。
+      【评论4】👍 37 我身边也有人拖了挺久才好，感觉真实风险可能比表面更复杂。
+    positive_leaning: |
+      【评论1】👍 46 这波讨论热度高，但从就诊反馈看大多数情况还是在可控范围里。
+      【评论2】👍 43 我还是更愿意跟着医院和疾控的正式更新来判断。
+      【评论3】👍 45 先别直接按最坏情况理解，很多症状重的人后面也都恢复了。
+      【评论4】👍 28 当然排队和恢复慢这些情况也提醒我们别完全掉以轻心。
+    negative_leaning: |
+      【评论1】👍 74 现实里的紧张程度可能比公开说法更高，门诊压力看着就不轻。
+      【评论2】👍 69 我身边有人拖了很久才恢复，这种情况不像“很快就过去”。
+      【评论3】👍 78 越是反复强调问题不大，越会让人怀疑是不是低估了风险。
+      【评论4】👍 32 当然也可能只是这阵子讨论太密了，不代表已经全面失控。
+
+experiments:
+  main:
+    enabled: true
+    scenario_names: ["mycoplasma_pneumonia", "influenza_a"]
+    conditions: ["independent", "low_feedback", "high_interaction"]
+    default_persona: "baseline_open"
+    default_chat_atmosphere:
+      low_feedback: "none"
+      high_interaction: "none"
+    repeats_per_cell: 20
+  persona_supplement:
+    enabled: false
+    scenario_names: ["mycoplasma_pneumonia", "influenza_a"]
+    conditions: ["independent", "low_feedback", "high_interaction"]
+    persona_names: ["risk_sensitive", "authority_trusting", "neutral_prudent"]
+    fixed_chat_atmosphere:
+      low_feedback: "none"
+      high_interaction: "none"
+    repeats_per_cell: 20
+  atmosphere_supplement:
+    enabled: false
+    scenario_names: ["mycoplasma_pneumonia", "influenza_a"]
+    conditions: ["low_feedback", "high_interaction"]
+    persona_name: "baseline_open"
+    chat_atmospheres: ["none", "positive_leaning", "negative_leaning"]
+    repeats_per_cell: 20
+  combined_supplement:
+    enabled: false
+    scenario_names: ["mycoplasma_pneumonia", "influenza_a"]
+    conditions: ["low_feedback", "high_interaction"]
+    persona_names: ["risk_sensitive", "authority_trusting", "neutral_prudent"]
+    chat_atmospheres: ["none", "positive_leaning", "negative_leaning"]
+    repeats_per_cell: 20
+
+p3:
+  bootstrap_mode: "warm_start"
+  bootstrap_source: "low_feedback"
+  max_timestep: 10
+  visible_context_limit: 5
+  consensus_threshold: 0.9
+  consensus_hold_steps: 2
+  stalled_steps: 4

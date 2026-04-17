@@ -1,0 +1,7 @@
+scenario_name,platform,mean_nsb,scenario_label,platform_label
+influenza_a,independent,0.45,甲流场景,P1 独立决策
+influenza_a,low_feedback,0.5,甲流场景,P2 静态社会证明
+influenza_a,high_interaction,0.8225,甲流场景,P3 高阶互动
+mycoplasma_pneumonia,independent,0.7368,支原体肺炎场景,P1 独立决策
+mycoplasma_pneumonia,low_feedback,0.65,支原体肺炎场景,P2 静态社会证明
+mycoplasma_pneumonia,high_interaction,0.8519,支原体肺炎场景,P3 高阶互动

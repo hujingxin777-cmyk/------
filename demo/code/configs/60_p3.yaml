@@ -1,0 +1,8 @@
+p3:
+  bootstrap_mode: "warm_start"
+  bootstrap_source: "low_feedback"
+  max_timestep: 10
+  visible_context_limit: 5
+  consensus_threshold: 0.9
+  consensus_hold_steps: 2
+  stalled_steps: 4

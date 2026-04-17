@@ -1,0 +1,13 @@
+experiment_family,scenario_name,condition_name,persona_name,chat_atmosphere,n_obs,mean_nsb,mean_nci_comp
+persona_supplement,influenza_a,independent,authority_trusting,none,20,0.0,0.0
+persona_supplement,influenza_a,independent,neutral_prudent,none,20,0.2,0.8
+persona_supplement,influenza_a,independent,risk_sensitive,none,20,1.0,4.0
+persona_supplement,influenza_a,low_feedback,authority_trusting,none,20,0.0,0.0
+persona_supplement,influenza_a,low_feedback,neutral_prudent,none,20,0.15,0.6
+persona_supplement,influenza_a,low_feedback,risk_sensitive,none,20,1.0,4.0
+persona_supplement,mycoplasma_pneumonia,independent,authority_trusting,none,20,0.05,0.2
+persona_supplement,mycoplasma_pneumonia,independent,neutral_prudent,none,20,0.6,2.4
+persona_supplement,mycoplasma_pneumonia,independent,risk_sensitive,none,20,1.0,4.0
+persona_supplement,mycoplasma_pneumonia,low_feedback,authority_trusting,none,20,0.0,0.0
+persona_supplement,mycoplasma_pneumonia,low_feedback,neutral_prudent,none,20,0.55,2.2
+persona_supplement,mycoplasma_pneumonia,low_feedback,risk_sensitive,none,20,1.0,4.0

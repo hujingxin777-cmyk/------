@@ -1,0 +1,5 @@
+experiment_family,scenario_name,condition_name,persona_name,chat_atmosphere,n_obs,mean_nsb,mean_nci_comp
+main,influenza_a,independent,baseline_open,none,20,0.45,1.8
+main,influenza_a,low_feedback,baseline_open,none,20,0.5,2.0
+main,mycoplasma_pneumonia,independent,baseline_open,none,19,0.7368,2.9474
+main,mycoplasma_pneumonia,low_feedback,baseline_open,none,20,0.65,2.6

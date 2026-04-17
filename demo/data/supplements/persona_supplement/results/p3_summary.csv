@@ -1,0 +1,3 @@
+experiment_family,scenario_name,condition_name,persona_name,chat_atmosphere,cell_persona_design,n_cells,mean_nsb,mean_gcr,mean_ssa,mean_final_timestep,stop_reason_counts
+persona_supplement,influenza_a,high_interaction,balanced_persona_mix,none,balanced_persona_mix,20,0.564,0.8148,0.0157,9.3,high_consensus:4; max_timestep:16
+persona_supplement,mycoplasma_pneumonia,high_interaction,balanced_persona_mix,none,balanced_persona_mix,20,0.599,0.8272,0.1126,8.05,high_consensus:8; max_timestep:12

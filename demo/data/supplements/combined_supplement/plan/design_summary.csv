@@ -1,0 +1,11 @@
+experiment_family,condition_name,n_runs,n_unique_cells
+atmosphere_supplement,high_interaction,120,6
+atmosphere_supplement,low_feedback,120,6
+combined_supplement,high_interaction,120,6
+combined_supplement,low_feedback,360,18
+main,high_interaction,40,2
+main,independent,40,2
+main,low_feedback,40,2
+persona_supplement,high_interaction,40,2
+persona_supplement,independent,120,6
+persona_supplement,low_feedback,120,6

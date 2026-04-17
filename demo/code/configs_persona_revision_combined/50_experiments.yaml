@@ -1,0 +1,33 @@
+experiments:
+  main:
+    enabled: true
+    scenario_names: ["mycoplasma_pneumonia", "influenza_a"]
+    conditions: ["independent", "low_feedback", "high_interaction"]
+    default_persona: "baseline_open"
+    default_chat_atmosphere:
+      low_feedback: "none"
+      high_interaction: "none"
+    repeats_per_cell: 20
+  persona_supplement:
+    enabled: true
+    scenario_names: ["mycoplasma_pneumonia", "influenza_a"]
+    conditions: ["independent", "low_feedback", "high_interaction"]
+    persona_names: ["risk_sensitive", "authority_trusting", "neutral_prudent"]
+    fixed_chat_atmosphere:
+      low_feedback: "none"
+      high_interaction: "none"
+    repeats_per_cell: 20
+  atmosphere_supplement:
+    enabled: true
+    scenario_names: ["mycoplasma_pneumonia", "influenza_a"]
+    conditions: ["low_feedback", "high_interaction"]
+    persona_name: "baseline_open"
+    chat_atmospheres: ["none", "positive_leaning", "negative_leaning"]
+    repeats_per_cell: 20
+  combined_supplement:
+    enabled: true
+    scenario_names: ["mycoplasma_pneumonia", "influenza_a"]
+    conditions: ["low_feedback", "high_interaction"]
+    persona_names: ["risk_sensitive", "authority_trusting", "neutral_prudent"]
+    chat_atmospheres: ["none", "positive_leaning", "negative_leaning"]
+    repeats_per_cell: 20

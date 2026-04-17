@@ -1,0 +1,10 @@
+persona_axis,condition_name,mean_nsb
+authority_trusting,high_interaction,0.1376
+authority_trusting,independent,0.025
+authority_trusting,low_feedback,0.0
+neutral_prudent,high_interaction,0.5184
+neutral_prudent,independent,0.4
+neutral_prudent,low_feedback,0.35000000000000003
+risk_sensitive,high_interaction,1.0
+risk_sensitive,independent,1.0
+risk_sensitive,low_feedback,1.0

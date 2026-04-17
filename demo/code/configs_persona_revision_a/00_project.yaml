@@ -1,0 +1,9 @@
+project:
+  name: "negative-info-selection"
+  output_dir: "demo/code/outputs"
+
+runtime:
+  max_concurrency: 3
+  api_concurrency: 3
+  batch_size: 3
+  batch_pause_seconds: 10

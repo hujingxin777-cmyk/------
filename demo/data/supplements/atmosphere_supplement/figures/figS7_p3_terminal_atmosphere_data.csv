@@ -1,0 +1,6 @@
+chat_atmosphere,terminal_community_atmosphere,count
+negative_leaning,negative_leaning,40
+none,negative_leaning,39
+none,positive_leaning,1
+positive_leaning,negative_leaning,39
+positive_leaning,positive_leaning,1

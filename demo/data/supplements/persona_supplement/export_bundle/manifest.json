@@ -1,0 +1,30 @@
+{
+  "output_dir": "demo/code/outputs",
+  "exported_files": [
+    "design_summary.csv",
+    "static_summary.csv",
+    "p3_summary.csv",
+    "p3_cell_summary.csv",
+    "p3_agent_persona_summary.csv",
+    "static_reason_keywords.csv",
+    "p3_reason_keywords.csv",
+    "p1_balance_audit.csv",
+    "fig1_platform_nsb.png",
+    "fig2_p3_dynamics.png",
+    "figS1_persona_heterogeneity.png",
+    "figS3_nci_comp_robustness.png",
+    "figS5_p3_stop_heatmap.png",
+    "figS6_p3_terminal_metrics.png",
+    "figS7_p3_terminal_atmosphere.png",
+    "figS8_p3_individual_trajectories.png",
+    "fig1_platform_nsb_data.csv",
+    "fig2_p3_dynamics_data.csv",
+    "figS1_persona_heterogeneity_data.csv",
+    "figS3_nci_comp_robustness_data.csv",
+    "figS5_p3_stop_heatmap_data.csv",
+    "figS6_p3_terminal_metrics_data.csv",
+    "figS7_p3_terminal_atmosphere_data.csv",
+    "figS8_p3_individual_trajectories_data.csv",
+    "export_summary.csv"
+  ]
+}

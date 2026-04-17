@@ -1,0 +1,7 @@
+experiment_family,scenario_name,condition_name,agent_persona_name,chat_atmosphere,n_rows,mean_nsb,mean_cb,mean_sb,mean_eb
+atmosphere_supplement,influenza_a,high_interaction,baseline_open,negative_leaning,129,0.9767,0.9767,0.9767,0.9457
+atmosphere_supplement,influenza_a,high_interaction,baseline_open,none,300,0.7667,0.7667,0.7667,0.7667
+atmosphere_supplement,influenza_a,high_interaction,baseline_open,positive_leaning,219,0.7717,0.7717,0.7717,0.7717
+atmosphere_supplement,mycoplasma_pneumonia,high_interaction,baseline_open,negative_leaning,132,0.9773,0.9773,0.9773,0.9773
+atmosphere_supplement,mycoplasma_pneumonia,high_interaction,baseline_open,none,186,0.8548,0.8548,0.8548,0.8548
+atmosphere_supplement,mycoplasma_pneumonia,high_interaction,baseline_open,positive_leaning,249,0.7952,0.7952,0.7952,0.7952

@@ -1,0 +1,7 @@
+experiment_family,scenario_name,condition_name,persona_name,chat_atmosphere,cell_persona_design,n_cells,mean_nsb,mean_gcr,mean_ssa,mean_final_timestep,stop_reason_counts
+combined_supplement,influenza_a,high_interaction,balanced_persona_mix,negative_leaning,balanced_persona_mix,20,0.8167,0.8833,0.5746,5.7,high_consensus:12; max_timestep:8
+combined_supplement,influenza_a,high_interaction,balanced_persona_mix,none,balanced_persona_mix,20,0.5364,0.8078,-0.056,9.65,high_consensus:3; max_timestep:17
+combined_supplement,influenza_a,high_interaction,balanced_persona_mix,positive_leaning,balanced_persona_mix,20,0.5541,0.8154,-0.0039,8.75,high_consensus:7; max_timestep:13
+combined_supplement,mycoplasma_pneumonia,high_interaction,balanced_persona_mix,negative_leaning,balanced_persona_mix,20,0.8154,0.8888,0.5679,6.1,high_consensus:14; max_timestep:6
+combined_supplement,mycoplasma_pneumonia,high_interaction,balanced_persona_mix,none,balanced_persona_mix,20,0.648,0.8494,0.2494,7.65,high_consensus:12; max_timestep:8
+combined_supplement,mycoplasma_pneumonia,high_interaction,balanced_persona_mix,positive_leaning,balanced_persona_mix,20,0.51,0.8033,-0.1112,9.8,high_consensus:4; max_timestep:16

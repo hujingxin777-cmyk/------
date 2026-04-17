@@ -1,0 +1,6 @@
+source_file,n_rows,columns
+static_summary.csv,18,"experiment_family, scenario_name, condition_name, persona_name, chat_atmosphere, n_obs, mean_nsb, mean_nci_comp"
+p3_summary.csv,6,"experiment_family, scenario_name, condition_name, persona_name, chat_atmosphere, cell_persona_design, n_cells, mean_nsb, mean_gcr, mean_ssa, mean_final_timestep, stop_reason_counts"
+p3_cell_summary.csv,120,"experiment_family, scenario_name, condition_name, persona_name, cell_persona_design, chat_atmosphere, repeat_index, n_events, final_timestep, mean_nsb, mean_gcr, mean_ssa, mean_scm, final_nsb, final_gcr, final_ssa, terminal_support_report_1_count, terminal_support_report_2_count, terminal_neutral_count, terminal_reply_count, terminal_post_count, terminal_like_count, terminal_repost_count, terminal_group_tendency, terminal_community_atmosphere, stop_reason, stop_timestep"
+p3_agent_persona_summary.csv,18,"experiment_family, scenario_name, condition_name, agent_persona_name, chat_atmosphere, n_rows, mean_nsb, mean_cb, mean_sb, mean_eb"
+p1_balance_audit.csv,6,"experiment_family, scenario_name, persona_name, n_obs, negative_share, positive_share"

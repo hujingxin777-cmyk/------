@@ -1,0 +1,13 @@
+module,scenario_name,condition_name,metric,value
+static_main,influenza_a,independent,mean_nsb,0.45
+static_main,influenza_a,low_feedback,mean_nsb,0.5
+static_main,mycoplasma_pneumonia,independent,mean_nsb,0.7368
+static_main,mycoplasma_pneumonia,low_feedback,mean_nsb,0.65
+p3_main,influenza_a,high_interaction,mean_nsb,0.8225
+p3_main,influenza_a,high_interaction,mean_gcr,0.9183
+p3_main,influenza_a,high_interaction,mean_ssa,0.6119
+p3_main,influenza_a,high_interaction,mean_final_timestep,4.3
+p3_main,mycoplasma_pneumonia,high_interaction,mean_nsb,0.8519
+p3_main,mycoplasma_pneumonia,high_interaction,mean_gcr,0.9232
+p3_main,mycoplasma_pneumonia,high_interaction,mean_ssa,0.6701
+p3_main,mycoplasma_pneumonia,high_interaction,mean_final_timestep,4.4

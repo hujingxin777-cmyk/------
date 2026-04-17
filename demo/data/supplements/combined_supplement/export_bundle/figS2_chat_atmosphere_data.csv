@@ -1,0 +1,7 @@
+chat_atmosphere,condition_name,mean_nsb
+none,high_interaction,0.86305
+none,low_feedback,0.625
+positive_leaning,high_interaction,0.8552500000000001
+positive_leaning,low_feedback,0.025
+negative_leaning,high_interaction,0.98695
+negative_leaning,low_feedback,1.0

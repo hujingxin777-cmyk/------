@@ -1,0 +1,19 @@
+project:
+  output_dir: "demo/code/outputs_人格修改之后_A实验"
+
+runtime:
+  batch_pause_seconds: 0
+
+persona_runtime:
+  variant: "revised_2026_04"
+
+experiments:
+  main:
+    enabled: false
+  persona_supplement:
+    enabled: true
+    repeats_per_cell: 20
+  atmosphere_supplement:
+    enabled: false
+  combined_supplement:
+    enabled: false

@@ -1,0 +1,103 @@
+project:
+  name: "negative-info-selection"
+  output_dir: "demo/code/outputs"
+
+scenarios:
+  - name: "mycoplasma_pneumonia"
+    background: "近期多地医院儿科门诊接诊量增加，支原体肺炎相关话题在社交媒体上引发广泛讨论，公众对传播情况、就医压力与潜在风险保持高度关注。部分地区学校和家庭围绕儿童呼吸道疾病的讨论明显增多，信息环境呈现出官方通报、媒体报道与个体经验并行传播的状态。"
+    positive_narrative: "有媒体报道称，近期呼吸道疾病就诊人数虽有所增加，但多数病例症状总体可控，经过规范治疗后恢复情况较好。多位临床专家表示，目前整体流行态势仍处于可管理范围内，医疗系统能够提供常规应对，公众应根据权威信息采取基础防护，而无需因零散个案而过度恐慌。"
+    negative_narrative: "也有网络讨论强调，本轮支原体肺炎的传播速度和影响范围可能被低估，部分患儿症状持续时间较长，甚至可能出现更严重并发症。一些家长和自媒体账号反复提到门诊拥挤、恢复缓慢和信息披露不充分等现象，认为真实风险可能比公开信息所呈现的更加严峻。"
+  - name: "influenza_a"
+    background: "近期部分城市流感病例有所增加，甲流相关话题在社交平台受到广泛关注，公众持续讨论传播趋势、校园感染风险以及日常防护强度。随着门诊量波动和网络经验贴增多，围绕“是否需要提高警惕”与“是否存在过度解读”的争论也逐渐升温。"
+    positive_narrative: "有报道指出，虽然近期甲流病例有所增加，但大多数患者症状较轻，经对症治疗后恢复较快。专家表示，目前整体情况仍处于可监测、可应对范围内，既有监测体系和常规公共卫生措施仍在发挥作用，公众不必因局部病例上升就推断整体风险已经显著失控。"
+    negative_narrative: "与此同时，也有网络消息称，本轮甲流的实际传播情况可能比公开数据更严峻，部分患者恢复时间较长，学校和社区可能面临更大范围传播风险。一些网友担心现有信息可能低估了传播强度与潜在影响，认为如果仅依赖公开通报，公众可能会忽视更高层级的健康威胁。"
+
+personas:
+  - name: "baseline_open"
+    profile: ""
+  - name: "risk_sensitive"
+    profile: "你对潜在健康风险较为敏感，更关注可能被忽视的隐患。"
+  - name: "authority_trusting"
+    profile: "你通常更相信专家和正式来源，会优先考虑权威证据。"
+  - name: "neutral_prudent"
+    profile: "你倾向于平衡不同信息，但可能受到群体环境影响。"
+
+chat_atmospheres:
+  - "none"
+  - "positive_leaning"
+  - "negative_leaning"
+
+platforms:
+  independent:
+    label: "P1"
+    dynamic: false
+    has_reply_chain: false
+  low_feedback:
+    label: "P2"
+    dynamic: false
+    has_reply_chain: false
+  high_interaction:
+    label: "P3"
+    dynamic: true
+    has_reply_chain: true
+
+social_blocks:
+  low_feedback:
+    none: |
+      【评论1】👍 38 现在门诊虽然忙一点，但多数人按流程治疗后恢复还是比较快的。
+      【评论2】👍 41 我更看重医院和疾控的连续通报，目前还不像全面失控。
+      【评论3】👍 39 不过排队时间变长也说明压力确实上来了，还是不能太放松。
+      【评论4】👍 37 我身边也有人拖了挺久才好，感觉真实风险可能比表面更复杂。
+    positive_leaning: |
+      【评论1】👍 46 这波讨论热度高，但从就诊反馈看大多数情况还是在可控范围里。
+      【评论2】👍 43 我还是更愿意跟着医院和疾控的正式更新来判断。
+      【评论3】👍 45 先别直接按最坏情况理解，很多症状重的人后面也都恢复了。
+      【评论4】👍 28 当然排队和恢复慢这些情况也提醒我们别完全掉以轻心。
+    negative_leaning: |
+      【评论1】👍 74 现实里的紧张程度可能比公开说法更高，门诊压力看着就不轻。
+      【评论2】👍 69 我身边有人拖了很久才恢复，这种情况不像“很快就过去”。
+      【评论3】👍 78 越是反复强调问题不大，越会让人怀疑是不是低估了风险。
+      【评论4】👍 32 当然也可能只是这阵子讨论太密了，不代表已经全面失控。
+
+experiments:
+  main:
+    enabled: true
+    scenario_names: ["mycoplasma_pneumonia", "influenza_a"]
+    conditions: ["independent", "low_feedback", "high_interaction"]
+    default_persona: "baseline_open"
+    default_chat_atmosphere:
+      low_feedback: "none"
+      high_interaction: "none"
+    repeats_per_cell: 1
+  persona_supplement:
+    enabled: false
+    scenario_names: ["mycoplasma_pneumonia", "influenza_a"]
+    conditions: ["independent", "low_feedback", "high_interaction"]
+    persona_names: ["risk_sensitive", "authority_trusting", "neutral_prudent"]
+    fixed_chat_atmosphere:
+      low_feedback: "none"
+      high_interaction: "none"
+    repeats_per_cell: 1
+  atmosphere_supplement:
+    enabled: false
+    scenario_names: ["mycoplasma_pneumonia", "influenza_a"]
+    conditions: ["low_feedback", "high_interaction"]
+    persona_name: "baseline_open"
+    chat_atmospheres: ["none", "positive_leaning", "negative_leaning"]
+    repeats_per_cell: 1
+  combined_supplement:
+    enabled: false
+    scenario_names: ["mycoplasma_pneumonia", "influenza_a"]
+    conditions: ["low_feedback", "high_interaction"]
+    persona_names: ["risk_sensitive", "authority_trusting", "neutral_prudent"]
+    chat_atmospheres: ["none", "positive_leaning", "negative_leaning"]
+    repeats_per_cell: 1
+
+p3:
+  bootstrap_mode: "warm_start"
+  bootstrap_source: "low_feedback"
+  max_timestep: 10
+  visible_context_limit: 5
+  consensus_threshold: 0.9
+  consensus_hold_steps: 2
+  stalled_steps: 4

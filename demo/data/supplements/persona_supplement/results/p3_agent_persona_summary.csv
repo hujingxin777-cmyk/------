@@ -1,0 +1,7 @@
+experiment_family,scenario_name,condition_name,agent_persona_name,chat_atmosphere,n_rows,mean_nsb,mean_cb,mean_sb,mean_eb
+persona_supplement,influenza_a,high_interaction,authority_trusting,none,186,0.1075,0.1075,0.1075,0.1075
+persona_supplement,influenza_a,high_interaction,neutral_prudent,none,186,0.543,0.543,0.543,0.5161
+persona_supplement,influenza_a,high_interaction,risk_sensitive,none,186,1.0,1.0,1.0,1.0
+persona_supplement,mycoplasma_pneumonia,high_interaction,authority_trusting,none,161,0.1677,0.1677,0.1677,0.1677
+persona_supplement,mycoplasma_pneumonia,high_interaction,neutral_prudent,none,160,0.4938,0.4938,0.4938,0.4688
+persona_supplement,mycoplasma_pneumonia,high_interaction,risk_sensitive,none,161,1.0,1.0,1.0,1.0

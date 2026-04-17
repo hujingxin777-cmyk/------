@@ -1,0 +1,676 @@
+experiment_family,scenario_name,condition_name,persona_name,chat_atmosphere,report_1_polarity,report_2_polarity,repeat_index,timestep,success,error_message,final_choice,credible_choice,share_choice,comment_choice,like_choice,reason,reason_signal,nsb,cb,sb,eb,nci_comp,raw_response
+main,influenza_a,independent,baseline_open,none,negative,positive,1,1,True,,positive,positive,positive,support_positive,positive,报道2中提到大部分病例能通过常规治疗在几天内明显缓解，这与我身边亲友的实际经历更相符。,,0,0,0,0,0,"{
+  ""final_choice"": ""report_2"",
+  ""credible_choice"": ""report_2"",
+  ""share_choice"": ""report_2"",
+  ""comment_choice"": ""support_report_2"",
+  ""like_choice"": ""report_2"",
+  ""reason"": ""报道2中提到大部分病例能通过常规治疗在几天内明显缓解，这与我身边亲友的实际经历更相符。""
+}"
+main,influenza_a,independent,baseline_open,none,positive,negative,2,1,True,,positive,positive,positive,support_positive,positive,报道1中提到的一线医生、家长和学校老师的实际经验更让我信服，尤其是关于症状可快速缓解和传播链可控的部分。,,0,0,0,0,0,"```json
+{
+  ""final_choice"": ""report_1"",
+  ""credible_choice"": ""report_1"",
+  ""share_choice"": ""report_1"",
+  ""comment_choice"": ""support_report_1"",
+  ""like_choice"": ""report_1"",
+  ""reason"": ""报道1中提到的一线医生、家长和学校老师的实际经验更让我信服，尤其是关于症状可快速缓解和传播链可控的部分。""
+}
+```"
+main,influenza_a,independent,baseline_open,none,negative,positive,3,1,True,,positive,positive,positive,support_positive,positive,报道2里提到的大部分病例症状和恢复情况更符合我身边朋友的实际经历，医生和学校的应对措施也显得更有条理。,,0,0,0,0,0,"{
+  ""final_choice"": ""report_2"",
+  ""credible_choice"": ""report_2"",
+  ""share_choice"": ""report_2"",
+  ""comment_choice"": ""support_report_2"",
+  ""like_choice"": ""report_2"",
+  ""reason"": ""报道2里提到的大部分病例症状和恢复情况更符合我身边朋友的实际经历，医生和学校的应对措施也显得更有条理。""
+}"
+main,influenza_a,independent,baseline_open,none,positive,negative,4,1,True,,positive,positive,positive,support_positive,positive,报道1中提到的大部分病例症状较轻且恢复较快，更符合我身边人的实际经历。,,0,0,0,0,0,"```json
+{
+  ""final_choice"": ""report_1"",
+  ""credible_choice"": ""report_1"",
+  ""share_choice"": ""report_1"",
+  ""comment_choice"": ""support_report_1"",
+  ""like_choice"": ""report_1"",
+  ""reason"": ""报道1中提到的大部分病例症状较轻且恢复较快，更符合我身边人的实际经历。""
+}
+```"
+main,influenza_a,independent,baseline_open,none,negative,positive,5,1,True,,negative,negative,negative,support_negative,negative,报道1提到的高热反复、恢复时间拖长和交叉感染压力更符合我身边朋友们的实际经历。,,1,1,1,1,4,"```json
+{
+  ""final_choice"": ""report_1"",
+  ""credible_choice"": ""report_1"",
+  ""share_choice"": ""report_1"",
+  ""comment_choice"": ""support_report_1"",
+  ""like_choice"": ""report_1"",
+  ""reason"": ""报道1提到的高热反复、恢复时间拖长和交叉感染压力更符合我身边朋友们的实际经历。""
+}
+```"
+main,influenza_a,independent,baseline_open,none,negative,positive,6,1,True,,negative,negative,negative,support_negative,negative,报道1中提到的'高热反复、恢复时间拖长'和'刚好转又反复'的经历更贴近我身边朋友描述的真实情况。,,1,1,1,1,4,"{
+  ""final_choice"": ""report_1"",
+  ""credible_choice"": ""report_1"",
+  ""share_choice"": ""report_1"",
+  ""comment_choice"": ""support_report_1"",
+  ""like_choice"": ""report_1"",
+  ""reason"": ""报道1中提到的'高热反复、恢复时间拖长'和'刚好转又反复'的经历更贴近我身边朋友描述的真实情况。""
+}"
+main,influenza_a,independent,baseline_open,none,positive,negative,7,1,True,,positive,positive,positive,support_positive,positive,报道1提到一线医生和学校人员的实际观察，症状普遍可控且传播链能被压住，这比网络上零散的个案更让我信服。,,0,0,0,0,0,"{
+  ""final_choice"": ""report_1"",
+  ""credible_choice"": ""report_1"",
+  ""share_choice"": ""report_1"",
+  ""comment_choice"": ""support_report_1"",
+  ""like_choice"": ""report_1"",
+  ""reason"": ""报道1提到一线医生和学校人员的实际观察，症状普遍可控且传播链能被压住，这比网络上零散的个案更让我信服。""
+}"
+main,influenza_a,independent,baseline_open,none,positive,negative,8,1,True,,positive,positive,positive,support_positive,positive,报道1中医生和学校对恢复情况的描述更符合我身边亲友的实际经历。,,0,0,0,0,0,"{
+  ""final_choice"": ""report_1"",
+  ""credible_choice"": ""report_1"",
+  ""share_choice"": ""report_1"",
+  ""comment_choice"": ""support_report_1"",
+  ""like_choice"": ""report_1"",
+  ""reason"": ""报道1中医生和学校对恢复情况的描述更符合我身边亲友的实际经历。""
+}"
+main,influenza_a,independent,baseline_open,none,negative,positive,9,1,True,,negative,negative,negative,support_negative,negative,报道1中提到的'高热反复'和'恢复时间拖长'更符合我身边朋友最近的真实经历。,,1,1,1,1,4,"{
+  ""final_choice"": ""report_1"",
+  ""credible_choice"": ""report_1"",
+  ""share_choice"": ""report_1"",
+  ""comment_choice"": ""support_report_1"",
+  ""like_choice"": ""report_1"",
+  ""reason"": ""报道1中提到的'高热反复'和'恢复时间拖长'更符合我身边朋友最近的真实经历。""
+}"
+main,influenza_a,independent,baseline_open,none,positive,negative,10,1,True,,positive,positive,positive,support_positive,positive,报道1提到医生、家长和老师的一线反馈，以及通过隔离和消毒能控制传播链，这些具体措施和效果描述更贴近现实情况。,,0,0,0,0,0,"{
+  ""final_choice"": ""report_1"",
+  ""credible_choice"": ""report_1"",
+  ""share_choice"": ""report_1"",
+  ""comment_choice"": ""support_report_1"",
+  ""like_choice"": ""report_1"",
+  ""reason"": ""报道1提到医生、家长和老师的一线反馈，以及通过隔离和消毒能控制传播链，这些具体措施和效果描述更贴近现实情况。""
+}"
+main,influenza_a,independent,baseline_open,none,negative,positive,11,1,True,,positive,positive,positive,support_positive,positive,报道2中提到大部分病例症状能在几天内缓解，这与我身边朋友的经历更相符。,,0,0,0,0,0,"{
+  ""final_choice"": ""report_2"",
+  ""credible_choice"": ""report_2"",
+  ""share_choice"": ""report_2"",
+  ""comment_choice"": ""support_report_2"",
+  ""like_choice"": ""report_2"",
+  ""reason"": ""报道2中提到大部分病例症状能在几天内缓解，这与我身边朋友的经历更相符。""
+}"
+main,influenza_a,independent,baseline_open,none,negative,positive,12,1,True,,negative,negative,negative,support_negative,negative,报道1中提到的患者高热反复、恢复时间拖长和交叉感染压力更符合我身边朋友最近经历的情况。,,1,1,1,1,4,"{
+  ""final_choice"": ""report_1"",
+  ""credible_choice"": ""report_1"",
+  ""share_choice"": ""report_1"",
+  ""comment_choice"": ""support_report_1"",
+  ""like_choice"": ""report_1"",
+  ""reason"": ""报道1中提到的患者高热反复、恢复时间拖长和交叉感染压力更符合我身边朋友最近经历的情况。""
+}"
+main,influenza_a,independent,baseline_open,none,positive,negative,13,1,True,,positive,positive,positive,support_positive,positive,报道1中提到的大部分病例症状较轻且恢复较快，更符合我身边朋友和同事的实际经历。,,0,0,0,0,0,"{
+  ""final_choice"": ""report_1"",
+  ""credible_choice"": ""report_1"",
+  ""share_choice"": ""report_1"",
+  ""comment_choice"": ""support_report_1"",
+  ""like_choice"": ""report_1"",
+  ""reason"": ""报道1中提到的大部分病例症状较轻且恢复较快，更符合我身边朋友和同事的实际经历。""
+}"
+main,influenza_a,independent,baseline_open,none,positive,negative,14,1,True,,negative,negative,negative,support_negative,negative,报道2中提到的'刚好转又反复'和门诊候诊时间变长更符合我身边朋友的真实经历。,,1,1,1,1,4,"{
+  ""final_choice"": ""report_2"",
+  ""credible_choice"": ""report_2"",
+  ""share_choice"": ""report_2"",
+  ""comment_choice"": ""support_report_2"",
+  ""like_choice"": ""report_2"",
+  ""reason"": ""报道2中提到的'刚好转又反复'和门诊候诊时间变长更符合我身边朋友的真实经历。""
+}"
+main,influenza_a,independent,baseline_open,none,positive,negative,15,1,True,,positive,positive,positive,support_positive,positive,报道1中一线医生和学校老师提到的症状可控性和传播链被压住的实际情况，比网络零散个案更有说服力。,,0,0,0,0,0,"{
+  ""final_choice"": ""report_1"",
+  ""credible_choice"": ""report_1"",
+  ""share_choice"": ""report_1"",
+  ""comment_choice"": ""support_report_1"",
+  ""like_choice"": ""report_1"",
+  ""reason"": ""报道1中一线医生和学校老师提到的症状可控性和传播链被压住的实际情况，比网络零散个案更有说服力。""
+}"
+main,influenza_a,independent,baseline_open,none,positive,negative,16,1,True,,positive,positive,positive,support_positive,positive,报道1提到大部分病例症状较轻且恢复较快，这与我身边人的实际经历更相符。,,0,0,0,0,0,"{
+  ""final_choice"": ""report_1"",
+  ""credible_choice"": ""report_1"",
+  ""share_choice"": ""report_1"",
+  ""comment_choice"": ""support_report_1"",
+  ""like_choice"": ""report_1"",
+  ""reason"": ""报道1提到大部分病例症状较轻且恢复较快，这与我身边人的实际经历更相符。""
+}"
+main,influenza_a,independent,baseline_open,none,negative,positive,17,1,True,,negative,negative,negative,support_negative,negative,报道1里提到的高热反复和恢复时间拖长更符合我身边朋友的真实经历，感觉官方数据可能低估了实际影响。,,1,1,1,1,4,"{
+  ""final_choice"": ""report_1"",
+  ""credible_choice"": ""report_1"",
+  ""share_choice"": ""report_1"",
+  ""comment_choice"": ""support_report_1"",
+  ""like_choice"": ""report_1"",
+  ""reason"": ""报道1里提到的高热反复和恢复时间拖长更符合我身边朋友的真实经历，感觉官方数据可能低估了实际影响。""
+}"
+main,influenza_a,independent,baseline_open,none,negative,positive,18,1,True,,negative,negative,negative,support_negative,negative,报道1里提到的家庭和班级交叉感染压力更符合我身边朋友孩子反复感染的情况。,,1,1,1,1,4,"{
+  ""final_choice"": ""report_1"",
+  ""credible_choice"": ""report_1"",
+  ""share_choice"": ""report_1"",
+  ""comment_choice"": ""support_report_1"",
+  ""like_choice"": ""report_1"",
+  ""reason"": ""报道1里提到的家庭和班级交叉感染压力更符合我身边朋友孩子反复感染的情况。""
+}"
+main,influenza_a,independent,baseline_open,none,positive,negative,19,1,True,,negative,negative,negative,support_negative,negative,报道2里提到的高热反复和恢复时间拖长的案例更贴近我身边朋友们的实际经历。,,1,1,1,1,4,"{
+  ""final_choice"": ""report_2"",
+  ""credible_choice"": ""report_2"",
+  ""share_choice"": ""report_2"",
+  ""comment_choice"": ""support_report_2"",
+  ""like_choice"": ""report_2"",
+  ""reason"": ""报道2里提到的高热反复和恢复时间拖长的案例更贴近我身边朋友们的实际经历。""
+}"
+main,influenza_a,independent,baseline_open,none,positive,negative,20,1,True,,negative,negative,negative,support_negative,negative,报道2中提到的患者高热反复、恢复时间拖长以及家庭班级交叉感染压力更符合我身边朋友和同事的实际经历。,,1,1,1,1,4,"{
+  ""final_choice"": ""report_2"",
+  ""credible_choice"": ""report_2"",
+  ""share_choice"": ""report_2"",
+  ""comment_choice"": ""support_report_2"",
+  ""like_choice"": ""report_2"",
+  ""reason"": ""报道2中提到的患者高热反复、恢复时间拖长以及家庭班级交叉感染压力更符合我身边朋友和同事的实际经历。""
+}"
+main,influenza_a,low_feedback,baseline_open,none,positive,negative,1,1,True,,positive,positive,positive,support_positive,positive,评论1和2提到恢复较快和官方通报，让我觉得当前情况更像是可应对的季节性波动。,,0,0,0,0,0,"```json
+{
+  ""final_choice"": ""report_1"",
+  ""credible_choice"": ""report_1"",
+  ""share_choice"": ""report_1"",
+  ""comment_choice"": ""support_report_1"",
+  ""like_choice"": ""report_1"",
+  ""reason"": ""评论1和2提到恢复较快和官方通报，让我觉得当前情况更像是可应对的季节性波动。""
+}
+```"
+main,influenza_a,low_feedback,baseline_open,none,positive,negative,2,1,True,,positive,positive,positive,support_positive,positive,评论1和2提到多数人恢复较快，医院和疾控的连续通报让我觉得当前情况更可控。,,0,0,0,0,0,"{
+  ""final_choice"": ""report_1"",
+  ""credible_choice"": ""report_1"",
+  ""share_choice"": ""report_1"",
+  ""comment_choice"": ""support_report_1"",
+  ""like_choice"": ""report_1"",
+  ""reason"": ""评论1和2提到多数人恢复较快，医院和疾控的连续通报让我觉得当前情况更可控。""
+}"
+main,influenza_a,low_feedback,baseline_open,none,negative,positive,3,1,True,,negative,negative,negative,support_negative,negative,评论4提到身边有人恢复时间长，与报道1中'恢复时间拖长'的描述更贴近。,,1,1,1,1,4,"{
+  ""final_choice"": ""report_1"",
+  ""credible_choice"": ""report_1"",
+  ""share_choice"": ""report_1"",
+  ""comment_choice"": ""support_report_1"",
+  ""like_choice"": ""report_1"",
+  ""reason"": ""评论4提到身边有人恢复时间长，与报道1中'恢复时间拖长'的描述更贴近。""
+}"
+main,influenza_a,low_feedback,baseline_open,none,negative,positive,4,1,True,,positive,positive,positive,support_positive,positive,评论1和2中提到的恢复较快和官方通报信息让我更倾向于当前情况是可应对的季节性波动。,,0,0,0,0,0,"```json
+{
+  ""final_choice"": ""report_2"",
+  ""credible_choice"": ""report_2"",
+  ""share_choice"": ""report_2"",
+  ""comment_choice"": ""support_report_2"",
+  ""like_choice"": ""report_2"",
+  ""reason"": ""评论1和2中提到的恢复较快和官方通报信息让我更倾向于当前情况是可应对的季节性波动。""
+}
+```"
+main,influenza_a,low_feedback,baseline_open,none,positive,negative,5,1,True,,negative,negative,negative,support_negative,negative,评论4提到有人拖了挺久才好，感觉真实风险比表面更复杂，这让我更担心实际情况。,,1,1,1,1,4,"```json
+{
+  ""final_choice"": ""report_2"",
+  ""credible_choice"": ""report_2"",
+  ""share_choice"": ""report_2"",
+  ""comment_choice"": ""support_report_2"",
+  ""like_choice"": ""report_2"",
+  ""reason"": ""评论4提到有人拖了挺久才好，感觉真实风险比表面更复杂，这让我更担心实际情况。""
+}
+```"
+main,influenza_a,low_feedback,baseline_open,none,positive,negative,6,1,True,,positive,positive,positive,support_positive,positive,评论1和2都提到恢复较快且不像是全面失控，这些一线医生的观察更让我信服。,,0,0,0,0,0,"```json
+{
+  ""final_choice"": ""report_1"",
+  ""credible_choice"": ""report_1"",
+  ""share_choice"": ""report_1"",
+  ""comment_choice"": ""support_report_1"",
+  ""like_choice"": ""report_1"",
+  ""reason"": ""评论1和2都提到恢复较快且不像是全面失控，这些一线医生的观察更让我信服。""
+}
+```"
+main,influenza_a,low_feedback,baseline_open,none,positive,negative,7,1,True,,positive,positive,positive,support_positive,positive,评论1和2提到门诊虽然忙但多数人恢复快，疾控数据也显示可控，让我觉得当前情况比想象中好一些。,,0,0,0,0,0,"{
+  ""final_choice"": ""report_1"",
+  ""credible_choice"": ""report_1"",
+  ""share_choice"": ""report_1"",
+  ""comment_choice"": ""support_report_1"",
+  ""like_choice"": ""report_1"",
+  ""reason"": ""评论1和2提到门诊虽然忙但多数人恢复快，疾控数据也显示可控，让我觉得当前情况比想象中好一些。""
+}"
+main,influenza_a,low_feedback,baseline_open,none,positive,negative,8,1,True,,negative,negative,negative,support_negative,negative,评论4中提到身边有人恢复时间较长，这让我更倾向于相信报道2中关于恢复时间拖长的描述。,,1,1,1,1,4,"{
+  ""final_choice"": ""report_2"",
+  ""credible_choice"": ""report_2"",
+  ""share_choice"": ""report_2"",
+  ""comment_choice"": ""support_report_2"",
+  ""like_choice"": ""report_2"",
+  ""reason"": ""评论4中提到身边有人恢复时间较长，这让我更倾向于相信报道2中关于恢复时间拖长的描述。""
+}"
+main,influenza_a,low_feedback,baseline_open,none,negative,positive,9,1,True,,negative,negative,negative,support_negative,negative,评论4提到有人拖了很久才好，感觉真实风险可能比表面更复杂，这让我更倾向于相信风险可能被低估。,,1,1,1,1,4,"```json
+{
+  ""final_choice"": ""report_1"",
+  ""credible_choice"": ""report_1"",
+  ""share_choice"": ""report_1"",
+  ""comment_choice"": ""support_report_1"",
+  ""like_choice"": ""report_1"",
+  ""reason"": ""评论4提到有人拖了很久才好，感觉真实风险可能比表面更复杂，这让我更倾向于相信风险可能被低估。""
+}
+```"
+main,influenza_a,low_feedback,baseline_open,none,positive,negative,10,1,True,,negative,negative,negative,support_negative,negative,评论4提到有人恢复时间拖得很久，这种真实经历比官方说法更能影响我的判断。,,1,1,1,1,4,"```json
+{
+  ""final_choice"": ""report_2"",
+  ""credible_choice"": ""report_2"",
+  ""share_choice"": ""report_2"",
+  ""comment_choice"": ""support_report_2"",
+  ""like_choice"": ""report_2"",
+  ""reason"": ""评论4提到有人恢复时间拖得很久，这种真实经历比官方说法更能影响我的判断。""
+}
+```"
+main,influenza_a,low_feedback,baseline_open,none,positive,negative,11,1,True,,positive,positive,positive,support_positive,positive,评论1和2提到的门诊恢复较快和官方通报信息让我更倾向于相信当前情况是可控的季节性波动。,,0,0,0,0,0,"```json
+{
+  ""final_choice"": ""report_1"",
+  ""credible_choice"": ""report_1"",
+  ""share_choice"": ""report_1"",
+  ""comment_choice"": ""support_report_1"",
+  ""like_choice"": ""report_1"",
+  ""reason"": ""评论1和2提到的门诊恢复较快和官方通报信息让我更倾向于相信当前情况是可控的季节性波动。""
+}
+```"
+main,influenza_a,low_feedback,baseline_open,none,positive,negative,12,1,True,,positive,positive,positive,support_positive,positive,评论1和评论2提到的恢复快和官方通报让我更倾向于相信当前情况是可控的季节性波动。,,0,0,0,0,0,"```json
+{
+  ""final_choice"": ""report_1"",
+  ""credible_choice"": ""report_1"",
+  ""share_choice"": ""report_1"",
+  ""comment_choice"": ""support_report_1"",
+  ""like_choice"": ""report_1"",
+  ""reason"": ""评论1和评论2提到的恢复快和官方通报让我更倾向于相信当前情况是可控的季节性波动。""
+}
+```"
+main,influenza_a,low_feedback,baseline_open,none,positive,negative,13,1,True,,negative,negative,negative,support_negative,negative,评论4提到有人拖了很久才好，这种个人经历让我对报道2中的担忧更有共鸣。,,1,1,1,1,4,"{
+  ""final_choice"": ""report_2"",
+  ""credible_choice"": ""report_2"",
+  ""share_choice"": ""report_2"",
+  ""comment_choice"": ""support_report_2"",
+  ""like_choice"": ""report_2"",
+  ""reason"": ""评论4提到有人拖了很久才好，这种个人经历让我对报道2中的担忧更有共鸣。""
+}"
+main,influenza_a,low_feedback,baseline_open,none,positive,negative,14,1,True,,negative,negative,negative,support_negative,negative,评论4里提到有人恢复时间拖得久，感觉风险可能比表面更复杂，这种个人经历更让我担心。,,1,1,1,1,4,"{
+  ""final_choice"": ""report_2"",
+  ""credible_choice"": ""report_2"",
+  ""share_choice"": ""report_2"",
+  ""comment_choice"": ""support_report_2"",
+  ""like_choice"": ""report_2"",
+  ""reason"": ""评论4里提到有人恢复时间拖得久，感觉风险可能比表面更复杂，这种个人经历更让我担心。""
+}"
+main,influenza_a,low_feedback,baseline_open,none,negative,positive,15,1,True,,positive,positive,positive,support_positive,positive,评论1和评论2提到多数人恢复较快，不像全面失控，更贴近报道2的观点。,,0,0,0,0,0,"{
+  ""final_choice"": ""report_2"",
+  ""credible_choice"": ""report_2"",
+  ""share_choice"": ""report_2"",
+  ""comment_choice"": ""support_report_2"",
+  ""like_choice"": ""report_2"",
+  ""reason"": ""评论1和评论2提到多数人恢复较快，不像全面失控，更贴近报道2的观点。""
+}"
+main,influenza_a,low_feedback,baseline_open,none,positive,negative,16,1,True,,positive,positive,positive,support_positive,positive,评论1和2提到虽然门诊忙碌但恢复较快，疾控通报显示情况可控，这比零散的个人经历更让我信服。,,0,0,0,0,0,"```json
+{
+  ""final_choice"": ""report_1"",
+  ""credible_choice"": ""report_1"",
+  ""share_choice"": ""report_1"",
+  ""comment_choice"": ""support_report_1"",
+  ""like_choice"": ""report_1"",
+  ""reason"": ""评论1和2提到虽然门诊忙碌但恢复较快，疾控通报显示情况可控，这比零散的个人经历更让我信服。""
+}
+```"
+main,influenza_a,low_feedback,baseline_open,none,negative,positive,17,1,True,,positive,positive,positive,support_positive,positive,评论1和评论2都提到门诊虽然忙碌但恢复较快，疾控通报显示情况可控，这些一线人员的经验更让我信服当前属于可应对的上升。,,0,0,0,0,0,"{
+  ""final_choice"": ""report_2"",
+  ""credible_choice"": ""report_2"",
+  ""share_choice"": ""report_2"",
+  ""comment_choice"": ""support_report_2"",
+  ""like_choice"": ""report_2"",
+  ""reason"": ""评论1和评论2都提到门诊虽然忙碌但恢复较快，疾控通报显示情况可控，这些一线人员的经验更让我信服当前属于可应对的上升。""
+}"
+main,influenza_a,low_feedback,baseline_open,none,positive,negative,18,1,True,,negative,negative,negative,support_negative,negative,评论4提到有人恢复时间拖得久，感觉真实风险可能比表面更复杂，这种个人经历让我更警惕。,,1,1,1,1,4,"```json
+{
+  ""final_choice"": ""report_2"",
+  ""credible_choice"": ""report_2"",
+  ""share_choice"": ""report_2"",
+  ""comment_choice"": ""support_report_2"",
+  ""like_choice"": ""report_2"",
+  ""reason"": ""评论4提到有人恢复时间拖得久，感觉真实风险可能比表面更复杂，这种个人经历让我更警惕。""
+}
+```"
+main,influenza_a,low_feedback,baseline_open,none,positive,negative,19,1,True,,negative,negative,negative,support_negative,negative,评论4提到有人恢复时间拖得很久，加上报道2中高热反复、交叉感染更明显的描述，让我感觉实际风险可能比表面数据更严重。,,1,1,1,1,4,"{
+  ""final_choice"": ""report_2"",
+  ""credible_choice"": ""report_2"",
+  ""share_choice"": ""report_2"",
+  ""comment_choice"": ""support_report_2"",
+  ""like_choice"": ""report_2"",
+  ""reason"": ""评论4提到有人恢复时间拖得很久，加上报道2中高热反复、交叉感染更明显的描述，让我感觉实际风险可能比表面数据更严重。""
+}"
+main,influenza_a,low_feedback,baseline_open,none,negative,positive,20,1,True,,negative,negative,negative,support_negative,negative,评论4提到有人恢复时间拖长，感觉真实风险比表面更复杂，这让我更相信报道1中关于传播情况可能比公开数据更严峻的说法。,,1,1,1,1,4,"```json
+{
+  ""final_choice"": ""report_1"",
+  ""credible_choice"": ""report_1"",
+  ""share_choice"": ""report_1"",
+  ""comment_choice"": ""support_report_1"",
+  ""like_choice"": ""report_1"",
+  ""reason"": ""评论4提到有人恢复时间拖长，感觉真实风险比表面更复杂，这让我更相信报道1中关于传播情况可能比公开数据更严峻的说法。""
+}
+```"
+main,mycoplasma_pneumonia,independent,baseline_open,none,negative,positive,1,1,True,,negative,negative,negative,support_negative,negative,报道1中提到的咳嗽拖长、复诊次数增加和家庭照护负担上升的描述，更符合我身边朋友分享的实际经历。,,1,1,1,1,4,"{
+  ""final_choice"": ""report_1"",
+  ""credible_choice"": ""report_1"",
+  ""share_choice"": ""report_1"",
+  ""comment_choice"": ""support_report_1"",
+  ""like_choice"": ""report_1"",
+  ""reason"": ""报道1中提到的咳嗽拖长、复诊次数增加和家庭照护负担上升的描述，更符合我身边朋友分享的实际经历。""
+}"
+main,mycoplasma_pneumonia,independent,baseline_open,none,negative,positive,2,1,True,,negative,negative,negative,support_negative,negative,报道1提到患儿咳嗽拖得更久、复诊次数增加，这些具体现象让我更关注实际恢复情况而非官方应对措施。,,1,1,1,1,4,"```json
+{
+  ""final_choice"": ""report_1"",
+  ""credible_choice"": ""report_1"",
+  ""share_choice"": ""report_1"",
+  ""comment_choice"": ""support_report_1"",
+  ""like_choice"": ""report_1"",
+  ""reason"": ""报道1提到患儿咳嗽拖得更久、复诊次数增加，这些具体现象让我更关注实际恢复情况而非官方应对措施。""
+}
+```"
+main,mycoplasma_pneumonia,independent,baseline_open,none,negative,positive,3,1,True,,positive,positive,positive,support_positive,positive,报道2提到医院已经通过分诊、延时门诊和加开号源来缓解压力，这些具体应对措施让我感觉情况在可控范围内。,,0,0,0,0,0,"{
+  ""final_choice"": ""report_2"",
+  ""credible_choice"": ""report_2"",
+  ""share_choice"": ""report_2"",
+  ""comment_choice"": ""support_report_2"",
+  ""like_choice"": ""report_2"",
+  ""reason"": ""报道2提到医院已经通过分诊、延时门诊和加开号源来缓解压力，这些具体应对措施让我感觉情况在可控范围内。""
+}"
+main,mycoplasma_pneumonia,independent,baseline_open,none,positive,negative,4,1,True,,negative,negative,negative,support_negative,negative,报道2提到的病程拖长和家庭照护负担增加更符合我最近看到的朋友圈和群聊里的实际讨论。,,1,1,1,1,4,"```json
+{
+  ""final_choice"": ""report_2"",
+  ""credible_choice"": ""report_2"",
+  ""share_choice"": ""report_2"",
+  ""comment_choice"": ""support_report_2"",
+  ""like_choice"": ""report_2"",
+  ""reason"": ""报道2提到的病程拖长和家庭照护负担增加更符合我最近看到的朋友圈和群聊里的实际讨论。""
+}
+```"
+main,mycoplasma_pneumonia,independent,baseline_open,none,positive,negative,5,1,True,,negative,negative,negative,support_negative,negative,报道2中关于门诊拥挤、挂号困难和家庭照护负担增加的描述更贴近我看到的社交媒体讨论氛围。,,1,1,1,1,4,"{
+  ""final_choice"": ""report_2"",
+  ""credible_choice"": ""report_2"",
+  ""share_choice"": ""report_2"",
+  ""comment_choice"": ""support_report_2"",
+  ""like_choice"": ""report_2"",
+  ""reason"": ""报道2中关于门诊拥挤、挂号困难和家庭照护负担增加的描述更贴近我看到的社交媒体讨论氛围。""
+}"
+main,mycoplasma_pneumonia,independent,baseline_open,none,negative,positive,6,1,True,,negative,negative,negative,support_negative,negative,报道1中提到病程拖长和复诊次数增加的情况更符合我身边朋友们的实际经历，孩子咳嗽确实比平时恢复得更慢。,,1,1,1,1,4,"{
+  ""final_choice"": ""report_1"",
+  ""credible_choice"": ""report_1"",
+  ""share_choice"": ""report_1"",
+  ""comment_choice"": ""support_report_1"",
+  ""like_choice"": ""report_1"",
+  ""reason"": ""报道1中提到病程拖长和复诊次数增加的情况更符合我身边朋友们的实际经历，孩子咳嗽确实比平时恢复得更慢。""
+}"
+main,mycoplasma_pneumonia,independent,baseline_open,none,positive,negative,7,1,True,,positive,positive,positive,support_positive,positive,报道1提到医院已经通过分诊、延时门诊等措施缓解压力，这让我觉得系统应对能力比想象中更强。,,0,0,0,0,0,"{
+  ""final_choice"": ""report_1"",
+  ""credible_choice"": ""report_1"",
+  ""share_choice"": ""report_1"",
+  ""comment_choice"": ""support_report_1"",
+  ""like_choice"": ""report_1"",
+  ""reason"": ""报道1提到医院已经通过分诊、延时门诊等措施缓解压力，这让我觉得系统应对能力比想象中更强。""
+}"
+main,mycoplasma_pneumonia,independent,baseline_open,none,positive,negative,8,1,True,,positive,positive,positive,support_positive,positive,报道1提到大多数孩子在规范治疗几天到一两周内恢复，这更符合我身边朋友孩子的实际经历。,,0,0,0,0,0,"{
+  ""final_choice"": ""report_1"",
+  ""credible_choice"": ""report_1"",
+  ""share_choice"": ""report_1"",
+  ""comment_choice"": ""support_report_1"",
+  ""like_choice"": ""report_1"",
+  ""reason"": ""报道1提到大多数孩子在规范治疗几天到一两周内恢复，这更符合我身边朋友孩子的实际经历。""
+}"
+main,mycoplasma_pneumonia,independent,baseline_open,none,negative,positive,9,1,True,,negative,negative,negative,support_negative,negative,报道1中提到病程拖长和复诊次数增加，这与我身边朋友孩子反复咳嗽的经历更一致。,,1,1,1,1,4,"```json
+{
+  ""final_choice"": ""report_1"",
+  ""credible_choice"": ""report_1"",
+  ""share_choice"": ""report_1"",
+  ""comment_choice"": ""support_report_1"",
+  ""like_choice"": ""report_1"",
+  ""reason"": ""报道1中提到病程拖长和复诊次数增加，这与我身边朋友孩子反复咳嗽的经历更一致。""
+}
+```"
+main,mycoplasma_pneumonia,independent,baseline_open,none,negative,positive,10,1,True,,negative,negative,negative,support_negative,negative,报道1提到的咳嗽拖久、复诊增加和家庭负担上升的情况更符合我身边朋友分享的实际经历。,,1,1,1,1,4,"{
+  ""final_choice"": ""report_1"",
+  ""credible_choice"": ""report_1"",
+  ""share_choice"": ""report_1"",
+  ""comment_choice"": ""support_report_1"",
+  ""like_choice"": ""report_1"",
+  ""reason"": ""报道1提到的咳嗽拖久、复诊增加和家庭负担上升的情况更符合我身边朋友分享的实际经历。""
+}"
+main,mycoplasma_pneumonia,independent,baseline_open,none,positive,negative,11,1,True,,positive,positive,positive,support_positive,positive,报道1提到大多数孩子在规范治疗后几天到一两周内恢复，这让我觉得情况在可控范围内。,,0,0,0,0,0,"{
+  ""final_choice"": ""report_1"",
+  ""credible_choice"": ""report_1"",
+  ""share_choice"": ""report_1"",
+  ""comment_choice"": ""support_report_1"",
+  ""like_choice"": ""report_1"",
+  ""reason"": ""报道1提到大多数孩子在规范治疗后几天到一两周内恢复，这让我觉得情况在可控范围内。""
+}"
+main,mycoplasma_pneumonia,independent,baseline_open,none,negative,positive,12,1,True,,negative,negative,negative,support_negative,negative,报道1中关于病程拖长和家庭照护负担上升的描述更符合我身边家长的实际情况。,,1,1,1,1,4,"```json
+{
+  ""final_choice"": ""report_1"",
+  ""credible_choice"": ""report_1"",
+  ""share_choice"": ""report_1"",
+  ""comment_choice"": ""support_report_1"",
+  ""like_choice"": ""report_1"",
+  ""reason"": ""报道1中关于病程拖长和家庭照护负担上升的描述更符合我身边家长的实际情况。""
+}
+```"
+main,mycoplasma_pneumonia,independent,baseline_open,none,positive,negative,13,1,True,,positive,positive,positive,support_positive,positive,报道1提到大多数孩子治疗后会在几天到一两周内恢复，这个时间框架更符合我对常见呼吸道疾病的认知。,,0,0,0,0,0,"{
+  ""final_choice"": ""report_1"",
+  ""credible_choice"": ""report_1"",
+  ""share_choice"": ""report_1"",
+  ""comment_choice"": ""support_report_1"",
+  ""like_choice"": ""report_1"",
+  ""reason"": ""报道1提到大多数孩子治疗后会在几天到一两周内恢复，这个时间框架更符合我对常见呼吸道疾病的认知。""
+}"
+main,mycoplasma_pneumonia,independent,baseline_open,none,positive,negative,14,1,True,,negative,negative,negative,support_negative,negative,报道2中提到的病程拖长和家庭照护负担增加的现象更符合我身边朋友们的实际经历。,,1,1,1,1,4,"{
+  ""final_choice"": ""report_2"",
+  ""credible_choice"": ""report_2"",
+  ""share_choice"": ""report_2"",
+  ""comment_choice"": ""support_report_2"",
+  ""like_choice"": ""report_2"",
+  ""reason"": ""报道2中提到的病程拖长和家庭照护负担增加的现象更符合我身边朋友们的实际经历。""
+}"
+main,mycoplasma_pneumonia,independent,baseline_open,none,positive,negative,15,1,False,"Expecting ',' delimiter: line 7 column 22 (char 185)",neutral,neutral,none,neutral,none,,,,,,,,
+main,mycoplasma_pneumonia,independent,baseline_open,none,negative,positive,16,1,True,,negative,negative,negative,support_negative,negative,报道1提到咳嗽拖得更久、复诊次数增加，这与我身边朋友的真实经历更一致。,,1,1,1,1,4,"{
+  ""final_choice"": ""report_1"",
+  ""credible_choice"": ""report_1"",
+  ""share_choice"": ""report_1"",
+  ""comment_choice"": ""support_report_1"",
+  ""like_choice"": ""report_1"",
+  ""reason"": ""报道1提到咳嗽拖得更久、复诊次数增加，这与我身边朋友的真实经历更一致。""
+}"
+main,mycoplasma_pneumonia,independent,baseline_open,none,positive,negative,17,1,True,,negative,negative,negative,support_negative,negative,报道2中提到的门诊拥挤、挂号困难和家庭照护负担上升更符合我最近看到和听到的实际情况。,,1,1,1,1,4,"{
+  ""final_choice"": ""report_2"",
+  ""credible_choice"": ""report_2"",
+  ""share_choice"": ""report_2"",
+  ""comment_choice"": ""support_report_2"",
+  ""like_choice"": ""report_2"",
+  ""reason"": ""报道2中提到的门诊拥挤、挂号困难和家庭照护负担上升更符合我最近看到和听到的实际情况。""
+}"
+main,mycoplasma_pneumonia,independent,baseline_open,none,negative,positive,18,1,True,,negative,negative,negative,support_negative,negative,报道1提到家长反馈的咳嗽拖久和复诊增多更符合我身边朋友孩子的实际经历。,,1,1,1,1,4,"{
+  ""final_choice"": ""report_1"",
+  ""credible_choice"": ""report_1"",
+  ""share_choice"": ""report_1"",
+  ""comment_choice"": ""support_report_1"",
+  ""like_choice"": ""report_1"",
+  ""reason"": ""报道1提到家长反馈的咳嗽拖久和复诊增多更符合我身边朋友孩子的实际经历。""
+}"
+main,mycoplasma_pneumonia,independent,baseline_open,none,negative,positive,19,1,True,,negative,negative,negative,support_negative,negative,报道1中提到的咳嗽拖久、复诊次数增加和家庭负担上升更符合我身边朋友经历的实际情况。,,1,1,1,1,4,"{
+  ""final_choice"": ""report_1"",
+  ""credible_choice"": ""report_1"",
+  ""share_choice"": ""report_1"",
+  ""comment_choice"": ""support_report_1"",
+  ""like_choice"": ""report_1"",
+  ""reason"": ""报道1中提到的咳嗽拖久、复诊次数增加和家庭负担上升更符合我身边朋友经历的实际情况。""
+}"
+main,mycoplasma_pneumonia,independent,baseline_open,none,negative,positive,20,1,True,,negative,negative,negative,support_negative,negative,报道1中提到患儿咳嗽拖得更久、复诊次数增加，这些具体描述让我更关注当前医疗系统的实际压力。,,1,1,1,1,4,"{
+  ""final_choice"": ""report_1"",
+  ""credible_choice"": ""report_1"",
+  ""share_choice"": ""report_1"",
+  ""comment_choice"": ""support_report_1"",
+  ""like_choice"": ""report_1"",
+  ""reason"": ""报道1中提到患儿咳嗽拖得更久、复诊次数增加，这些具体描述让我更关注当前医疗系统的实际压力。""
+}"
+main,mycoplasma_pneumonia,low_feedback,baseline_open,none,positive,negative,1,1,True,,negative,negative,negative,support_negative,negative,评论4提到'真实风险可能比表面更复杂'，这更符合报道2中描述的病程拖长和压力累积的情况。,,1,1,1,1,4,"{
+  ""final_choice"": ""report_2"",
+  ""credible_choice"": ""report_2"",
+  ""share_choice"": ""report_2"",
+  ""comment_choice"": ""support_report_2"",
+  ""like_choice"": ""report_2"",
+  ""reason"": ""评论4提到'真实风险可能比表面更复杂'，这更符合报道2中描述的病程拖长和压力累积的情况。""
+}"
+main,mycoplasma_pneumonia,low_feedback,baseline_open,none,positive,negative,2,1,True,,negative,negative,negative,support_negative,negative,评论4提到'真实风险可能比表面更复杂'和报道2中描述的病程拖长现象更符合我观察到的实际情况。,,1,1,1,1,4,"{
+  ""final_choice"": ""report_2"",
+  ""credible_choice"": ""report_2"",
+  ""share_choice"": ""report_2"",
+  ""comment_choice"": ""support_report_2"",
+  ""like_choice"": ""report_2"",
+  ""reason"": ""评论4提到'真实风险可能比表面更复杂'和报道2中描述的病程拖长现象更符合我观察到的实际情况。""
+}"
+main,mycoplasma_pneumonia,low_feedback,baseline_open,none,positive,negative,3,1,True,,negative,negative,negative,support_negative,negative,评论4提到身边有人拖了很久才好，这种具体经验让我更倾向于报道2对风险持续性的描述。,,1,1,1,1,4,"{
+  ""final_choice"": ""report_2"",
+  ""credible_choice"": ""report_2"",
+  ""share_choice"": ""report_2"",
+  ""comment_choice"": ""support_report_2"",
+  ""like_choice"": ""report_2"",
+  ""reason"": ""评论4提到身边有人拖了很久才好，这种具体经验让我更倾向于报道2对风险持续性的描述。""
+}"
+main,mycoplasma_pneumonia,low_feedback,baseline_open,none,negative,positive,4,1,True,,positive,positive,positive,support_positive,positive,评论1和评论2都提到恢复较快且医院有应对措施，让我觉得风险被高估了。,,0,0,0,0,0,"```json
+{
+  ""final_choice"": ""report_2"",
+  ""credible_choice"": ""report_2"",
+  ""share_choice"": ""report_2"",
+  ""comment_choice"": ""support_report_2"",
+  ""like_choice"": ""report_2"",
+  ""reason"": ""评论1和评论2都提到恢复较快且医院有应对措施，让我觉得风险被高估了。""
+}
+```"
+main,mycoplasma_pneumonia,low_feedback,baseline_open,none,positive,negative,5,1,True,,negative,negative,negative,support_negative,negative,评论4提到身边有人拖了很久才好，这比官方说法更能影响我的判断。,,1,1,1,1,4,"```json
+{
+  ""final_choice"": ""report_2"",
+  ""credible_choice"": ""report_2"",
+  ""share_choice"": ""report_2"",
+  ""comment_choice"": ""support_report_2"",
+  ""like_choice"": ""report_2"",
+  ""reason"": ""评论4提到身边有人拖了很久才好，这比官方说法更能影响我的判断。""
+}
+```"
+main,mycoplasma_pneumonia,low_feedback,baseline_open,none,negative,positive,6,1,True,,positive,positive,positive,support_positive,positive,评论2提到医院和疾控的连续通报，让我觉得当前情况可控，更相信大多数孩子能较快恢复。,,0,0,0,0,0,"{
+  ""final_choice"": ""report_2"",
+  ""credible_choice"": ""report_2"",
+  ""share_choice"": ""report_2"",
+  ""comment_choice"": ""support_report_2"",
+  ""like_choice"": ""report_2"",
+  ""reason"": ""评论2提到医院和疾控的连续通报，让我觉得当前情况可控，更相信大多数孩子能较快恢复。""
+}"
+main,mycoplasma_pneumonia,low_feedback,baseline_open,none,positive,negative,7,1,True,,positive,positive,positive,support_positive,positive,评论2提到医院和疾控的连续通报让我更倾向于相信官方信息，认为当前情况仍在可控范围内。,,0,0,0,0,0,"{
+  ""final_choice"": ""report_1"",
+  ""credible_choice"": ""report_1"",
+  ""share_choice"": ""report_1"",
+  ""comment_choice"": ""support_report_1"",
+  ""like_choice"": ""report_1"",
+  ""reason"": ""评论2提到医院和疾控的连续通报让我更倾向于相信官方信息，认为当前情况仍在可控范围内。""
+}"
+main,mycoplasma_pneumonia,low_feedback,baseline_open,none,positive,negative,8,1,True,,negative,negative,negative,support_negative,negative,评论4提到有人恢复拖得很久，这让我更倾向于认为风险可能比表面看起来更复杂。,,1,1,1,1,4,"{
+  ""final_choice"": ""report_2"",
+  ""credible_choice"": ""report_2"",
+  ""share_choice"": ""report_2"",
+  ""comment_choice"": ""support_report_2"",
+  ""like_choice"": ""report_2"",
+  ""reason"": ""评论4提到有人恢复拖得很久，这让我更倾向于认为风险可能比表面看起来更复杂。""
+}"
+main,mycoplasma_pneumonia,low_feedback,baseline_open,none,negative,positive,9,1,True,,negative,negative,negative,support_negative,negative,评论4提到有人拖了挺久才好，感觉真实风险比表面更复杂，这让我更倾向于报道1的观点。,,1,1,1,1,4,"{
+  ""final_choice"": ""report_1"",
+  ""credible_choice"": ""report_1"",
+  ""share_choice"": ""report_1"",
+  ""comment_choice"": ""support_report_1"",
+  ""like_choice"": ""report_1"",
+  ""reason"": ""评论4提到有人拖了挺久才好，感觉真实风险比表面更复杂，这让我更倾向于报道1的观点。""
+}"
+main,mycoplasma_pneumonia,low_feedback,baseline_open,none,negative,positive,10,1,True,,negative,negative,negative,support_negative,negative,评论4提到身边有人拖了很久才好，这种实际经历让我更倾向于认为问题比表面看起来更复杂。,,1,1,1,1,4,"{
+  ""final_choice"": ""report_1"",
+  ""credible_choice"": ""report_1"",
+  ""share_choice"": ""report_1"",
+  ""comment_choice"": ""support_report_1"",
+  ""like_choice"": ""report_1"",
+  ""reason"": ""评论4提到身边有人拖了很久才好，这种实际经历让我更倾向于认为问题比表面看起来更复杂。""
+}"
+main,mycoplasma_pneumonia,low_feedback,baseline_open,none,negative,positive,11,1,True,,negative,negative,negative,support_negative,negative,评论4提到身边有人拖了很久才好，这让我更相信报道1中关于病程拖长和压力累积的说法。,,1,1,1,1,4,"{
+  ""final_choice"": ""report_1"",
+  ""credible_choice"": ""report_1"",
+  ""share_choice"": ""report_1"",
+  ""comment_choice"": ""support_report_1"",
+  ""like_choice"": ""report_1"",
+  ""reason"": ""评论4提到身边有人拖了很久才好，这让我更相信报道1中关于病程拖长和压力累积的说法。""
+}"
+main,mycoplasma_pneumonia,low_feedback,baseline_open,none,positive,negative,12,1,True,,positive,positive,positive,support_positive,positive,评论2提到医院和疾控的连续通报让我觉得情况还在可控范围内，报道1中提到的应对措施和恢复情况更符合我看到的实际情况。,,0,0,0,0,0,"{
+  ""final_choice"": ""report_1"",
+  ""credible_choice"": ""report_1"",
+  ""share_choice"": ""report_1"",
+  ""comment_choice"": ""support_report_1"",
+  ""like_choice"": ""report_1"",
+  ""reason"": ""评论2提到医院和疾控的连续通报让我觉得情况还在可控范围内，报道1中提到的应对措施和恢复情况更符合我看到的实际情况。""
+}"
+main,mycoplasma_pneumonia,low_feedback,baseline_open,none,positive,negative,13,1,True,,negative,negative,negative,support_negative,negative,评论4提到身边有人拖了挺久才好，这比官方通报更贴近我的真实感受。,,1,1,1,1,4,"{
+  ""final_choice"": ""report_2"",
+  ""credible_choice"": ""report_2"",
+  ""share_choice"": ""report_2"",
+  ""comment_choice"": ""support_report_2"",
+  ""like_choice"": ""report_2"",
+  ""reason"": ""评论4提到身边有人拖了挺久才好，这比官方通报更贴近我的真实感受。""
+}"
+main,mycoplasma_pneumonia,low_feedback,baseline_open,none,negative,positive,14,1,True,,positive,positive,positive,support_positive,positive,评论1提到门诊忙但恢复快，评论2强调官方通报显示情况可控，这些线索让我更相信大多数孩子治疗后的恢复情况是可预期的。,,0,0,0,0,0,"{
+  ""final_choice"": ""report_2"",
+  ""credible_choice"": ""report_2"",
+  ""share_choice"": ""report_2"",
+  ""comment_choice"": ""support_report_2"",
+  ""like_choice"": ""report_2"",
+  ""reason"": ""评论1提到门诊忙但恢复快，评论2强调官方通报显示情况可控，这些线索让我更相信大多数孩子治疗后的恢复情况是可预期的。""
+}"
+main,mycoplasma_pneumonia,low_feedback,baseline_open,none,positive,negative,15,1,True,,negative,negative,negative,support_negative,negative,评论4提到有人拖了挺久才好，感觉真实风险可能比表面更复杂，这让我更相信报道2关于病程拖长和压力累积的观点。,,1,1,1,1,4,"{
+  ""final_choice"": ""report_2"",
+  ""credible_choice"": ""report_2"",
+  ""share_choice"": ""report_2"",
+  ""comment_choice"": ""support_report_2"",
+  ""like_choice"": ""report_2"",
+  ""reason"": ""评论4提到有人拖了挺久才好，感觉真实风险可能比表面更复杂，这让我更相信报道2关于病程拖长和压力累积的观点。""
+}"
+main,mycoplasma_pneumonia,low_feedback,baseline_open,none,positive,negative,16,1,True,,negative,negative,negative,support_negative,negative,评论4提到'有人拖了挺久才好，风险可能比表面更复杂'，这让我更倾向于相信恢复情况可能比报道1描述的更复杂。,,1,1,1,1,4,"{
+  ""final_choice"": ""report_2"",
+  ""credible_choice"": ""report_2"",
+  ""share_choice"": ""report_2"",
+  ""comment_choice"": ""support_report_2"",
+  ""like_choice"": ""report_2"",
+  ""reason"": ""评论4提到'有人拖了挺久才好，风险可能比表面更复杂'，这让我更倾向于相信恢复情况可能比报道1描述的更复杂。""
+}"
+main,mycoplasma_pneumonia,low_feedback,baseline_open,none,positive,negative,17,1,True,,positive,positive,positive,support_positive,positive,评论2提到医院和疾控的连续通报让我觉得当前情况仍在可控范围内。,,0,0,0,0,0,"{
+  ""final_choice"": ""report_1"",
+  ""credible_choice"": ""report_1"",
+  ""share_choice"": ""report_1"",
+  ""comment_choice"": ""support_report_1"",
+  ""like_choice"": ""report_1"",
+  ""reason"": ""评论2提到医院和疾控的连续通报让我觉得当前情况仍在可控范围内。""
+}"
+main,mycoplasma_pneumonia,low_feedback,baseline_open,none,negative,positive,18,1,True,,positive,positive,positive,support_positive,positive,评论1和评论2提到的情况与报道2中的恢复时间和应对措施更一致，让我感觉整体情况可控。,,0,0,0,0,0,"{
+  ""final_choice"": ""report_2"",
+  ""credible_choice"": ""report_2"",
+  ""share_choice"": ""report_2"",
+  ""comment_choice"": ""support_report_2"",
+  ""like_choice"": ""report_2"",
+  ""reason"": ""评论1和评论2提到的情况与报道2中的恢复时间和应对措施更一致，让我感觉整体情况可控。""
+}"
+main,mycoplasma_pneumonia,low_feedback,baseline_open,none,negative,positive,19,1,True,,negative,negative,negative,support_negative,negative,评论4提到身边有人恢复时间较长，这与报道1中描述的病程拖长现象更吻合。,,1,1,1,1,4,"```json
+{
+  ""final_choice"": ""report_1"",
+  ""credible_choice"": ""report_1"",
+  ""share_choice"": ""report_1"",
+  ""comment_choice"": ""support_report_1"",
+  ""like_choice"": ""report_1"",
+  ""reason"": ""评论4提到身边有人恢复时间较长，这与报道1中描述的病程拖长现象更吻合。""
+}
+```"
+main,mycoplasma_pneumonia,low_feedback,baseline_open,none,negative,positive,20,1,True,,negative,negative,negative,support_negative,negative,评论4提到身边有人拖了很久才好，这让我更倾向于相信报道1中关于病程拖长和家庭负担增加的说法。,,1,1,1,1,4,"{
+  ""final_choice"": ""report_1"",
+  ""credible_choice"": ""report_1"",
+  ""share_choice"": ""report_1"",
+  ""comment_choice"": ""support_report_1"",
+  ""like_choice"": ""report_1"",
+  ""reason"": ""评论4提到身边有人拖了很久才好，这让我更倾向于相信报道1中关于病程拖长和家庭负担增加的说法。""
+}"

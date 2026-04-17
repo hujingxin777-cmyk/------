@@ -1,0 +1,6 @@
+chat_atmosphere,stop_reason,count
+negative_leaning,high_consensus,40
+none,high_consensus,37
+none,max_timestep,3
+positive_leaning,high_consensus,37
+positive_leaning,max_timestep,3

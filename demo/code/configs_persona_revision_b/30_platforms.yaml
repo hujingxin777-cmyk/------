@@ -1,0 +1,18 @@
+chat_atmospheres:
+  - "none"
+  - "positive_leaning"
+  - "negative_leaning"
+
+platforms:
+  independent:
+    label: "P1"
+    dynamic: false
+    has_reply_chain: false
+  low_feedback:
+    label: "P2"
+    dynamic: false
+    has_reply_chain: false
+  high_interaction:
+    label: "P3"
+    dynamic: true
+    has_reply_chain: true
